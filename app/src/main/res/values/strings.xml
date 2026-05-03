@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">APP-13</string>
+    <string name="app_title">APP-13 David Saltiveri Civit</string>
+
+    <string name="main_title">Dades personals</string>
+    <string name="second_title">Dades alumne</string>
+    <string name="main_subtitle">Guarda i recupera les dades personals de forma ràpida i visual.</string>
+    <string name="second_subtitle">Desa les dades d’alumne en un fitxer intern i recupera-les quan vulguis.</string>
+
+    <string name="hint_nom">Nom</string>
+    <string name="hint_cognom">Cognom</string>
+    <string name="hint_dni">DNI</string>
+    <string name="hint_email">Email</string>
+
+    <string name="hint_adreca">Adreça</string>
+    <string name="hint_codi_postal">Codi postal</string>
+    <string name="hint_poblacio">Població</string>
+    <string name="hint_estudis">Estudis</string>
+    <string name="hint_escola">Escola</string>
+    <string name="hint_estatura">Estatura</string>
+    <string name="hint_treball">Treball</string>
+
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_recuperar">Recuperar</string>
+    <string name="btn_segona_pantalla">Segona pantalla</string>
+    <string name="btn_primera_pantalla">Primera pantalla</string>
+    <string name="btn_tancar">Tancar app</string>
+
+    <string name="menu_save">Guardar</string>
+    <string name="menu_load">Recuperar</string>
+    <string name="menu_second">Segona pantalla</string>
+    <string name="menu_first">Primera pantalla</string>
+
+    <string name="msg_saved_prefs">Dades guardades a SharedPreferences</string>
+    <string name="msg_saved_file">Dades guardades al fitxer intern</string>
+    <string name="msg_no_file_yet">Encara no hi ha cap fitxer guardat</string>
+    <string name="msg_error_saving">Error guardant: %1$s</string>
+
+    <string name="treball_si">Sí</string>
+    <string name="treball_no">No</string>
+
+    <string-array name="estudis_items">
+        <item>ESO</item>
+        <item>Batxillerat</item>
+        <item>CFGM</item>
+        <item>CFGS</item>
+        <item>Universitat</item>
+        <item>Altres</item>
+    </string-array>
+</resources>
